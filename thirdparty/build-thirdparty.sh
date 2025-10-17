@@ -56,7 +56,7 @@ fi
 cd $TP_DIR
 
 # Download thirdparties.
-sh ${TP_DIR}/download-thirdparty.sh
+bash ${TP_DIR}/download-thirdparty.sh
 
 # set COMPILER
 if [[ ! -z ${TENANN_GCC_HOME} ]]; then

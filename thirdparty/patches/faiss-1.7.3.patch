@@ -1,3 +1,15 @@
+diff --git a/faiss/Index.h b/faiss/Index.h
+index 1234567..abcdefg 100644
+--- a/faiss/Index.h
++++ b/faiss/Index.h
+@@ -12,6 +12,7 @@
+
+ #include <faiss/MetricType.h>
+ #include <cstdio>
++#include <cstdint>
+ #include <sstream>
+ #include <string>
+ #include <typeinfo>
 diff --git a/faiss/CMakeLists.txt b/faiss/CMakeLists.txt
 index fd3ddb3..73b5757 100644
 --- a/faiss/CMakeLists.txt
